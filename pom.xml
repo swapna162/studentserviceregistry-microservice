@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.cisco</groupId>
-	<artifactId>student-microservice</artifactId>
+	<artifactId>student-serviceregistry-microservice</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>student-microservice</name>
 	<description>Demo project for Spring Boot</description>
